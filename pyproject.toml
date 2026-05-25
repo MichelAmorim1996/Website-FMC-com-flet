@@ -1,0 +1,28 @@
+[project]
+name = "fmc-service"
+version = "0.1.0"
+description = "Site profissional para atendimento em ambulância"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Michel Amorim", email = "michel.amorim1996@hotmail.com" }
+]
+dependencies = [
+    "flet>=0.82.0"
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=0.82.0",
+    "flet-desktop-light>=0.82.0",
+    "flet-web>=0.82.0",
+]
+
+[tool.flet]
+org = "com.bpgstore"
+product = "fmc-service"
+company = "Flet"
+copyright = "Copyright (C) 2023-2026 by Flet"
+
+[tool.flet.app]
+path = "src"
